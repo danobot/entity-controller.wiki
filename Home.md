@@ -1,1 +1,1 @@
-Welcome to the entity-controller wiki!
+[Entity Controller Documentation](https://danobot.github.io/ec-docs/)
